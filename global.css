@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #cac3c3;
+}

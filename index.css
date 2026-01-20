@@ -1,0 +1,87 @@
+* {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  box-sizing: border-box;
+}
+
+main {
+  height: 100vh; /* viewport height */
+  background-color: #f2f2f2;
+  /* text-align: center;
+  padding-top: 100px; */
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+main > h1 {
+  font-size: 32px;
+}
+
+.container {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.item {
+  height: 100px;
+  width: 100px;
+  border: 1px solid #000;
+}
+
+.vermelho {
+  background-color: #ff0505;
+}
+
+.verde {
+  background-color: #6cf739;
+}
+
+.amarelo {
+  background-color: #f8ff29;
+}
+
+.preto {
+  background-color: #000;
+}
+
+.azul {
+  background-color: #373dec;
+}
+
+.laranja {
+  background-color: #ffb829;
+}
+
+@media screen and (width <= 654px) {
+  main {
+    height: 100%;
+    background-color: #585757;
+    padding-top: 50px;
+  }
+
+  .container {
+    flex-direction: column;
+    margin-bottom: 30px;
+  }
+}
+
+@media screen and (width <= 320px){
+  main > h1 {
+    font-size: 20px;
+  }
+  main > p {
+    font-size: 12px;
+  }
+}
+
+/* rem => root => raiz (html)
+  1rem = 16px; -> padrão
+  2rem = 32px;  */
+
+/* em => valor em cima do valor do pai  */
